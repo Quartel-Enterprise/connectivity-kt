@@ -7,7 +7,7 @@ plugins {
 }
 
 group = "software.quare"
-version = "1.3.0"
+version = "1.4.0"
 
 kotlin {
     explicitApi()
@@ -41,6 +41,7 @@ kotlin {
     iosSimulatorArm64()
     macosArm64()
     watchosArm64()
+    watchosDeviceArm64()
     watchosSimulatorArm64()
     linuxX64()
     linuxArm64()
